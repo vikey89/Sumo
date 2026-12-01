@@ -17,7 +17,7 @@
     "build:cli": "npm run build && cargo build --release --manifest-path server/Cargo.toml"
   },
   "dependencies": {
-    "@babylonjs/core": "^9.33.2"
+    "@babylonjs/core": "^9.38.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
